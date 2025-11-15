@@ -1,0 +1,21 @@
+{
+  "name": "solari",
+  "version": "1.0.0",
+  "description": "Solari - Privacy-preserving NFT auction platform powered by Zama fhEVM",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network sepolia",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@fhevm/hardhat-plugin": "^0.3.0-1",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.27.0",
+    "dotenv": "^16.4.5"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "^0.9.1",
+    "@zama-fhe/relayer-sdk": "^0.3.0-5",
+    "ethers": "^6.13.4"
+  }
+}
