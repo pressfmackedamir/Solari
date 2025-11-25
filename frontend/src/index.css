@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 背景色 - 拍卖浅色主题 */
+    --background: 43 100% 97%; /* #FFFAF0 花白色 */
+    --foreground: 24 60% 12%; /* #2C1810 深棕色 */
+
+    /* 卡片 */
+    --card: 0 0% 100%; /* #FFFFFF 纯白 */
+    --card-foreground: 24 60% 12%;
+
+    /* 弹窗 */
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 60% 12%;
+
+    /* 主色 - 金色 */
+    --primary: 43 88% 38%; /* #B8860B */
+    --primary-foreground: 0 0% 100%;
+
+    /* 辅色 - 香槟金 */
+    --secondary: 42 56% 91%; /* #F7E7CE */
+    --secondary-foreground: 24 60% 12%;
+
+    /* 灰度 */
+    --muted: 30 33% 55%; /* #8B7355 */
+    --muted-foreground: 30 33% 55%;
+
+    /* 强调色 - 青铜色 */
+    --accent: 30 50% 50%; /* #CD7F32 */
+    --accent-foreground: 0 0% 100%;
+
+    /* 成功色 */
+    --success: 120 61% 34%; /* #228B22 */
+
+    /* 错误色 */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* 边框 */
+    --border: 43 88% 38% / 0.2; /* 金色 20% */
+    --input: 43 88% 38% / 0.3; /* 金色 30% */
+    --ring: 43 88% 38%; /* 金色 */
+
+    /* 圆角 */
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+
+  body {
+    @apply bg-background-primary text-text-primary font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
